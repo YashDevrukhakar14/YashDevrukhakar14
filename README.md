@@ -38,7 +38,7 @@ A secure file-sharing application with authentication, role-based access control
 
 **Status:** Previously deployed; the earlier infrastructure was shut down to avoid recurring costs.
 
-[View repository](https://github.com/YashDevrukhakar14/LinkSecure-proto)
+[View repository](https://github.com/YashDevrukhakar14/LinkSecure-Prototype)
 
 ### SWIFT – Student Wellness Intelligence Framework
 
