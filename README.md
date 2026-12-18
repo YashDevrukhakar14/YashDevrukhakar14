@@ -26,9 +26,13 @@ A multi-tenant API gateway prototype focused on request validation, hierarchical
 
 ### UrbanBank – Automated Server Recovery System
 
-Backend-oriented system for server health monitoring, incident management, alerts, and recovery workflows, with containerized services and a Jenkins CI/CD pipeline.
+An infrastructure reliability and automated incident-response platform for simulated bank branch servers. It monitors server health, evaluates configurable alert rules, manages incident lifecycles, queues recovery runbooks, and verifies health after recovery. The system includes RBAC, Prometheus/Grafana observability, Docker Compose deployment, Jenkins and GitHub Actions CI/CD, and Kubernetes configuration.
 
-**Stack:** Python, FastAPI, PostgreSQL, Docker, Jenkins
+**Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, React, TypeScript, Docker, Prometheus, Grafana, Jenkins, Kubernetes
+
+**Note:** Branch servers are simulated by a deterministic telemetry generator; the API, worker, PostgreSQL, monitoring, and recovery services run as real containers.
+
+[View repository](https://github.com/YashDevrukhakar14/UrbanBank-Automated-Server-Recovery-System)
 
 ### LinkSecure – Secure Cloud File Sharing
 
